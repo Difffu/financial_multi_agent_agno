@@ -1,0 +1,29 @@
+# Requirements for Multi-Agent Financial Analysis System
+
+# Core Framework
+agno>=2.2.13
+
+# LLM Models & APIs
+openai>=1.0.0
+google-genai>=1.49.0
+
+# Data Processing
+pandas>=2.0.0
+openpyxl>=3.1.0  # Excel support
+PyPDF2>=4.0.0    # PDF processing
+python-docx>=0.8.11  # DOCX processing
+
+# Report Generation
+reportlab>=4.0.0
+
+# Environment & Configuration
+python-dotenv>=1.0.0
+
+# Optional: For enhanced functionality
+requests>=2.31.0  # HTTP requests for APIs
+numpy>=1.24.0     # Numerical computations
+
+# Development (optional)
+pytest>=7.0.0
+black>=23.0.0
+flake8>=6.0.0
