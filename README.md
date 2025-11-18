@@ -18,8 +18,6 @@ Create `.env` file in the project root:
 GEMINI_API_KEY=sk-your-api-key-here
 ```
 
-Get your API key from: https://platform.openai.com/api-keys
-
 ### Step 3: Run the Application
 
 **Option A: Interactive Mode (Recommended for first-time users)**
